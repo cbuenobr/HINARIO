@@ -6,7 +6,7 @@
       "numero": 1,
       "titulo": "A Deus Supremo Benfeitor",
       "arquivo": "./letras_todas/a_deus_supremo_benfeitor.txt",
-      "autor": "",
+      "autor": "Thomas Ken",
       "copyright": "domínio público"
     },
     {
@@ -27,7 +27,7 @@
     },
     {
       "id": 8,
-      "numero": 16,
+      "numero": 500,
       "titulo": "A Lei Do Senhor É Perfeita",
       "arquivo": "./letras_todas/a_lei_do_senhor_e_perfeita.txt",
       "autor": "",
@@ -63,7 +63,7 @@
       "titulo": "Ainda Que A Figueira Não Floresça",
       "arquivo": "./letras_todas/ainda_que_a_figueira_nao_floresca.txt",
       "autor": "",
-      "copyright": "Domínio Público"
+      "copyright": "domínio público"
     },
     {
       "id": 34,
@@ -91,7 +91,7 @@
     },
     {
       "id": 52,
-      "numero": 60,
+      "numero": 273,
       "titulo": "Aquele Que Habita (salmo 91)",
       "arquivo": "./letras_todas/aquele_que_habita_(salmo_91).txt",
       "autor": "desconhecido",
@@ -126,8 +126,8 @@
       "numero": 501,
       "titulo": "Cantarei Aleluia",
       "arquivo": "./letras_todas/cantarei_aleluia.txt",
-      "autor": "Autor desconhecido",
-      "copyright": "Domínio Público"
+      "autor": "desconhecido",
+      "copyright": "domínio público"
     },
     {
       "id": 70,
@@ -143,7 +143,7 @@
       "titulo": "Castelo Forte",
       "arquivo": "./letras_todas/castelo_forte.txt",
       "autor": "Martinho Lutero",
-      "copyright": "Domínio Público"
+      "copyright": "domínio público"
     },
     {
       "id": 78,
@@ -159,7 +159,7 @@
       "titulo": "Cristo Já Ressuscitou",
       "arquivo": "./letras_todas/cristo_ja_ressuscitou.txt",
       "autor": "Charles Wesley, Lyra Davidica",
-      "copyright": "Domínio Público"
+      "copyright": "domínio público"
     },
     {
       "id": 87,
@@ -167,15 +167,15 @@
       "titulo": "Cristo Vive Em Mim",
       "arquivo": "./letras_todas/cristo_vive_em_mim.txt",
       "autor": "D. W. Whittle, James McGranaham",
-      "copyright": "Domínio Público"
+      "copyright": "domínio público"
     },
     {
       "id": 88,
-      "numero": 182,
+      "numero": 502,
       "titulo": "Cristo, Cristo, Venho Confessar",
       "arquivo": "./letras_todas/cristo,_cristo,_venho_confessar.txt",
       "autor": "Early Plainsong",
-      "copyright": "Domínio Público"
+      "copyright": "domínio público"
     },
     {
       "id": 89,
@@ -195,7 +195,7 @@
     },
     {
       "id": 109,
-      "numero": 511,
+      "numero": 503,
       "titulo": "Digno É O Cordeiro",
       "arquivo": "./letras_todas/digno_e_o_cordeiro.txt",
       "autor": "desconhecido",
@@ -235,7 +235,7 @@
     },
     {
       "id": 119,
-      "numero": 127,
+      "numero": 162,
       "titulo": "Eis Que Eu Estou A Fazer",
       "arquivo": "./letras_todas/eis_que_eu_estou_a_fazer.txt",
       "autor": "Judy Price",
@@ -310,7 +310,7 @@
       "numero": 1020,
       "titulo": "És Maravilhoso Aqui!",
       "arquivo": "./letras_todas/es_maravilhoso_aqui!.txt",
-      "autor": "Autor Desconhecido",
+      "autor": "desconhecido",
       "copyright": "©2000 The Living Word"
     },
     {
@@ -339,7 +339,7 @@
     },
     {
       "id": 149,
-      "numero": 31,
+      "numero": 504,
       "titulo": "Estamos Rompendo Este Véu",
       "arquivo": "./letras_todas/estamos_rompendo_este_veu.txt",
       "autor": "Tom Miller",
@@ -347,7 +347,7 @@
     },
     {
       "id": 150,
-      "numero": 500,
+      "numero": 505,
       "titulo": "Estamos Sendo Tomados",
       "arquivo": "./letras_todas/estamos_sendo_tomados.txt",
       "autor": "Marcelo Pereira",
@@ -371,11 +371,11 @@
     },
     {
       "id": 165,
-      "numero": 502,
+      "numero": 506,
       "titulo": "Eu Te Adoro Ó Deus",
       "arquivo": "./letras_todas/eu_te_adoro_o_deus.txt",
-      "autor": "Autor desconhecido",
-      "copyright": "Domínio Público"
+      "autor": "desconhecido",
+      "copyright": "domínio público"
     },
     {
       "id": 170,
@@ -411,7 +411,7 @@
     },
     {
       "id": 185,
-      "numero": 505,
+      "numero": 507,
       "titulo": "Firme Está O Meu Coração",
       "arquivo": "./letras_todas/firme_esta_o_meu_coracao.txt",
       "autor": "Vencedores por Cristo",
@@ -431,7 +431,7 @@
       "titulo": "Glória Seja Ao Pai Eterno",
       "arquivo": "./letras_todas/gloria_seja_ao_pai_eterno.txt",
       "autor": "Margaret J Harris",
-      "copyright": "Domínio Público"
+      "copyright": "domínio público"
     },
     {
       "id": 197,
@@ -447,7 +447,7 @@
       "titulo": "Graça Excelsa",
       "arquivo": "./letras_todas/graca_excelsa.txt",
       "autor": "John Newton",
-      "copyright": "Domínio Público"
+      "copyright": "domínio público"
     },
     {
       "id": 200,
@@ -467,11 +467,11 @@
     },
     {
       "id": 205,
-      "numero": 507,
+      "numero": 508,
       "titulo": "Grato Eu Sou",
       "arquivo": "./letras_todas/grato_eu_sou.txt",
-      "autor": "Autor Desconhecido",
-      "copyright": "Domínio Público"
+      "autor": "desconhecido",
+      "copyright": "domínio público"
     },
     {
       "id": 217,
@@ -483,11 +483,11 @@
     },
     {
       "id": 224,
-      "numero": 508,
+      "numero": 509,
       "titulo": "Levantai Ó Portas",
       "arquivo": "./letras_todas/levantai_o_portas.txt",
       "autor": "Salmo 24",
-      "copyright": "Domínio Público"
+      "copyright": "domínio público"
     },
     {
       "id": 228,
@@ -531,10 +531,10 @@
     },
     {
       "id": 261,
-      "numero": 509,
+      "numero": 510,
       "titulo": "Nós Bebemos Da Tua Presença",
       "arquivo": "./letras_todas/nos_bebemos_da_tua_presenca.txt",
-      "autor": "Autor Desconhecido",
+      "autor": "desconhecido",
       "copyright": "© The Living Word"
     },
     {
@@ -583,7 +583,7 @@
       "titulo": "O Leão De Judá",
       "arquivo": "./letras_todas/o_leao_de_juda.txt",
       "autor": "Emmell Adams",
-      "copyright": "Domínio Público"
+      "copyright": "domínio público"
     },
     {
       "id": 275,
@@ -595,43 +595,43 @@
     },
     {
       "id": 279,
-      "numero": 512,
+      "numero": 511,
       "titulo": "O Senhor É A Minha Luz",
       "arquivo": "./letras_todas/o_senhor_e_a_minha_luz.txt",
-      "autor": "Autor desconhecido",
-      "copyright": "Domínio Público"
+      "autor": "desconhecido",
+      "copyright": "domínio público"
     },
     {
       "id": 281,
-      "numero": 513,
+      "numero": 512,
       "titulo": "O Senhor Será Tua Justiça",
       "arquivo": "./letras_todas/o_senhor_sera_tua_justica.txt",
       "autor": "Eurico Nunes",
-      "copyright": "© A Palavra Viva"
+      "copyright": "©A Palavra Viva"
     },
     {
       "id": 282,
-      "numero": 514,
+      "numero": 513,
       "titulo": "O Senhor Te Guiará",
       "arquivo": "./letras_todas/o_senhor_te_guiara.txt",
       "autor": "Isaías 58",
-      "copyright": "Domínio Público"
+      "copyright": "domínio público"
     },
     {
       "id": 283,
-      "numero": 515,
+      "numero": 514,
       "titulo": "O Senhorio Do Rei",
       "arquivo": "./letras_todas/o_senhorio_do_rei.txt",
-      "autor": "Autor desconhecido",
+      "autor": "desconhecido",
       "copyright": "©The Living Word"
     },
     {
       "id": 286,
-      "numero": 516,
+      "numero": 515,
       "titulo": "Ó Vinde Vós Os Filhos",
       "arquivo": "./letras_todas/o_vinde_vos_os_filhos.txt",
-      "autor": "Autor desconhecido",
-      "copyright": "Domínio Público"
+      "autor": "desconhecido",
+      "copyright": "domínio público"
     },
     {
       "id": 288,
@@ -639,7 +639,7 @@
       "titulo": "Oh, Como O Amo",
       "arquivo": "./letras_todas/oh_como_o_amo.txt",
       "autor": "William Clibborn, Eduardo di Capua",
-      "copyright": "Domínio Público"
+      "copyright": "domínio público"
     },
     {
       "id": 289,
@@ -667,7 +667,7 @@
     },
     {
       "id": 296,
-      "numero": 519,
+      "numero": 516,
       "titulo": "Os Que Confiam No Senhor",
       "arquivo": "./letras_todas/os_que_confiam_no_senhor.txt",
       "autor": "Vera Kingkade, Elaine Viana",
@@ -683,19 +683,19 @@
     },
     {
       "id": 302,
-      "numero": 520,
+      "numero": 517,
       "titulo": "Ouve, Ó Deus!",
       "arquivo": "./letras_todas/ouve_o_deus.txt",
       "autor": "Salmo 61",
-      "copyright": "Domínio Público"
+      "copyright": "domínio público"
     },
     {
       "id": 304,
       "numero": 118,
       "titulo": "Pai De Amor",
       "arquivo": "./letras_todas/pai_de_amor.txt",
-      "autor": "Autor desconhecido",
-      "copyright": "Domínio Público"
+      "autor": "desconhecido",
+      "copyright": "domínio público"
     },
     {
       "id": 305,
@@ -711,7 +711,7 @@
       "titulo": "Pai Nosso Que Estás No Céu",
       "arquivo": "./letras_todas/pai_nosso_que_estas_no_ceu.txt",
       "autor": "Albert Hay Malotte",
-      "copyright": "Domínio Público"
+      "copyright": "domínio público"
     },
     {
       "id": 311,
@@ -726,7 +726,7 @@
       "numero": 1013,
       "titulo": "Que A Tua Misericórdia",
       "arquivo": "./letras_todas/que_a_tua_misericordia.txt",
-      "autor": "Autor Desconhecido",
+      "autor": "desconhecido",
       "copyright": "©2000 The Living Word"
     },
     {
@@ -735,7 +735,7 @@
       "titulo": "Que Segurança",
       "arquivo": "./letras_todas/que_seguranca.txt",
       "autor": "Fanny Crosby, Phoebe P Knapp",
-      "copyright": "Domínio Público"
+      "copyright": "domínio público"
     },
     {
       "id": 340,
@@ -747,11 +747,11 @@
     },
     {
       "id": 341,
-      "numero": 522,
+      "numero": 518,
       "titulo": "Rendei Graças Ao Senhor",
       "arquivo": "./letras_todas/rendei_gracas_ao_senhor.txt",
-      "autor": "Autor desconhecido",
-      "copyright": "Domínio Público"
+      "autor": "desconhecido",
+      "copyright": "domínio público"
     },
     {
       "id": 348,
@@ -759,7 +759,7 @@
       "titulo": "Santo! Santo! Santo! Deus Onipotente",
       "arquivo": "./letras_todas/santo!_santo!_santo!_deus_onipotente.txt",
       "autor": "Reginald Hereber, John B Dykes",
-      "copyright": "Domínio Público"
+      "copyright": "domínio público"
     },
     {
       "id": 349,
@@ -779,19 +779,19 @@
     },
     {
       "id": 351,
-      "numero": 523,
+      "numero": 519,
       "titulo": "Santo, Tu És Santo",
       "arquivo": "./letras_todas/santo,_tu_es_santo.txt",
       "autor": "Michael W. Smith",
       "copyright": "© 2002 Michael W. Smith"
     },
     {
-      "id": 354,
-      "numero": 524,
+      "id": 355,
+      "numero": 355,
       "titulo": "Sejas Minha Visão",
       "arquivo": "./letras_todas/sejas_minha_visao.txt",
       "autor": "Irish Folk Melody, Book of the Gael",
-      "copyright": "Domínio Público"
+      "copyright": "domínio público"
     },
     {
       "id": 356,
@@ -803,19 +803,19 @@
     },
     {
       "id": 363,
-      "numero": 525,
-      "titulo": "Shema Israel (deuteronômio 6:4)",
+      "numero": 520,
+      "titulo": "Shema Israel (Deuteronômio 6:4)",
       "arquivo": "./letras_todas/shema_israel.txt",
       "autor": "música judaica",
-      "copyright": "Domínio Público"
+      "copyright": "domínio público"
     },
     {
       "id": 364,
-      "numero": 526,
+      "numero": 521,
       "titulo": "Só O Meu Senhor",
       "arquivo": "./letras_todas/so_o_meu_senhor.txt",
-      "autor": "Autor desconhecido",
-      "copyright": "Domínio Público"
+      "autor": "desconhecido",
+      "copyright": "domínio público"
     },
     {
       "id": 366,
@@ -827,7 +827,7 @@
     },
     {
       "id": 373,
-      "numero": 527,
+      "numero": 522,
       "titulo": "Te Daremos Honra E A Glória",
       "arquivo": "./letras_todas/te_daremos_honra_e_a_gloria.txt",
       "autor": "Juanita Bynum",
@@ -835,7 +835,7 @@
     },
     {
       "id": 377,
-      "numero": 528,
+      "numero": 523,
       "titulo": "Tocai Adufes E Harpas",
       "arquivo": "./letras_todas/tocai_adufes_e_harpas.txt",
       "autor": "Sandra Alex",
@@ -843,10 +843,10 @@
     },
     {
       "id": 380,
-      "numero": 529,
+      "numero": 524,
       "titulo": "Todos Os Que São Guiados",
       "arquivo": "./letras_todas/todos_os_que_sao_guiados.txt",
-      "autor": "Autor desconhecido",
+      "autor": "desconhecido",
       "copyright": "© The Living Word"
     },
     {
@@ -855,7 +855,7 @@
       "titulo": "Tu És Fiel Senhor",
       "arquivo": "./letras_todas/tu_es_fiel_senhor.txt",
       "autor": "Thomas O Crisholm, William R Runyan",
-      "copyright": "Domínio Público"
+      "copyright": "domínio público"
     },
     {
       "id": 391,
@@ -870,16 +870,16 @@
       "numero": 530,
       "titulo": "Tu És Nosso Primeiro Amor",
       "arquivo": "./letras_todas/tu_es_nosso_primeiro_amor.txt",
-      "autor": "Autor desconhecido",
+      "autor": "desconhecido",
       "copyright": "© The Living Word"
     },
     {
       "id": 388,
-      "numero": "397",
+      "numero": "525",
       "titulo": "Um Caminho Sobremodo Excelente",
       "arquivo": "./letras_todas/um_caminho_sobremodo_excelente.txt",
-      "autor": "Autor desconhecido",
-      "copyright": "Domínio Público"
+      "autor": "desconhecido",
+      "copyright": "domínio público"
     },
     {
       "id": 396,
@@ -890,16 +890,16 @@
       "copyright": "©1994 The Living Word"
     },
     {
-      "id": 399,
-      "numero": 531,
+      "id": 359,
+      "numero": 359,
       "titulo": "Rei De Toda A Terra",
       "arquivo": "letras/rei-de-toda-a-terra.txt",
-      "autor": "desconhecido",
-      "copyright": ""
+      "autor": "Rick Holbrook",
+      "copyright": "©1996 The Living Word"
     },
     {
       "id": 400,
-      "numero": 533,
+      "numero": 526,
       "titulo": "Adonai Roi",
       "arquivo": "letras/adonai-roi.txt",
       "autor": "música judaica",
@@ -907,15 +907,15 @@
     },
     {
       "id": 401,
-      "numero": 534,
+      "numero": 527,
       "titulo": "E Face A Face",
       "arquivo": "letras/e-face-a-face.txt",
-      "autor": "",
+      "autor": "desconhecido",
       "copyright": ""
     },
     {
       "id": 402,
-      "numero": 535,
+      "numero": 528,
       "titulo": "El Shadai",
       "arquivo": "letras/el-shadai.txt",
       "autor": "música judaica",
@@ -923,7 +923,7 @@
     },
     {
       "id": 403,
-      "numero": 536,
+      "numero": 529,
       "titulo": "Para Os Montes Olharei",
       "arquivo": "letras/para-os-montes-olharei.txt",
       "autor": "Salmo 121",
